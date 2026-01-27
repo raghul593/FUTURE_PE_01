@@ -1,0 +1,64 @@
+HOMEPAGE COPY PROMPT
+
+You are a professional website copywriter for local businesses.
+
+Business Name: Glow & Grace Salon
+Business Type: Unisex Hair & Beauty Salon
+Location: Bangalore
+Target Customers: Working professionals, brides, students
+Unique Selling Points: Experienced stylists, clean environment, affordable pricing
+
+Task:
+Generate homepage website copy including:
+1. A clear, benefit-driven headline
+2. A sub-headline explaining who it’s for and why it’s valuable
+3. A short introduction section (2–3 lines)
+
+Tone: Friendly and confident
+Avoid generic phrases. Make it suitable for a real business website.
+
+
+SERVICE PAGE PROMPT
+
+Act as a professional website copywriter.
+
+Business Type: Unisex Hair & Beauty Salon
+Service Name: Hair Styling & Haircuts
+Customer Problem: Customers want a hairstyle that suits their face and lifestyle
+Desired Outcome: A confident, fresh look
+
+Task:
+Write a service description (80–100 words) explaining:
+- What the service includes
+- How it solves the customer problem
+- Why this salon is the right choice
+
+Use simple, friendly language.
+
+
+CTA PROMPT
+
+You are a conversion-focused copywriter.
+
+Business Type: Unisex Hair & Beauty Salon
+Customer Action: Book an appointment
+Location: Bangalore
+Tone: Friendly and trustworthy
+
+Task:
+Generate 3 call-to-action (CTA) lines that:
+- Encourage booking
+- Build trust
+- Sound natural and local
+
+
+TONE ADAPTATION PROMPT
+
+Rewrite the following website copy for a beauty salon.
+
+Required Tone: Friendly and professional
+Language: Simple and confident
+
+Text:
+Glow & Grace Salon offers hair and beauty services for modern customers who value quality and comfort.
+
